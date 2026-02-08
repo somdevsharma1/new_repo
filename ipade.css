@@ -1,0 +1,168 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.top {
+    width: 96%;
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 10px 20px;
+
+}
+
+.ipade {
+    text-decoration: none;
+    font-family: sans-serif;
+    margin-top: 7px;
+
+}
+
+.sona {
+    font-size: 15px;
+    color: olive;
+    text-decoration: none;
+    padding-left: 10px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+.sona:hover {
+    color: white;
+    transition: 0.5s ease;
+
+}
+
+.ram {
+    border-radius: 5px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    font-size: 15px;
+}
+
+.ram:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    transition: 0.5s ease;
+}
+
+.rom {
+    border-radius: 5px;
+    padding: 10px;
+    background-color: orangered;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+    border: 2px solid orangered;
+
+}
+
+.rom:hover {
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.Aword {
+    height: 80vh;
+    width: 100%;
+    background-image: url("./2.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.coder-dad {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.deva {
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+
+}
+
+.deva:hover {
+    cursor: pointer;
+}
+.bigbox-dad{
+    width: 99.8%;
+    height: 100vh ;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+
+}
+.madium-box{
+    width: 80% ;
+    height: 90vh;
+    /* border: 2px solid green; */
+    margin-bottom: 15px;
+}
+.small-box{
+    width: 100%;
+    height: 40vh  ;
+    margin-bottom: 27px ; 
+    /* border: 2px solid blue; */
+    display: flex;
+}
+
+.part-1{
+    width: 450px;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: whitesmoke;
+    border: 1px solid whitesmoke;
+
+
+    
+}
+.part-1:hover{
+    cursor: pointer;
+}
+.part-1 img{
+    width: 100%;
+    height: 40vh;
+    margin-left: 10px;
+
+}
+.part-2{
+    width: 450px;
+    height: 185px;
+    margin-left: 30px;
+    background-color: whitesmoke;
+    border: 1px solid whitesmoke;
+
+    
+}
+.small-box2{
+    width: 100%;
+    height: 40vh  ;
+    margin-bottom: 0px ; 
+    /* border: 2px solid orangered; */
+    display: flex;
+}
+.foot{
+    height: 20px;
+    width: 900px;
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    
+}
